@@ -1,4 +1,4 @@
-## Hi, I'm Selzing Moses 👋
+## Hi, I'm Selzing Moses 
 
 ### A Data Analyst | Business Intelligence | Digital Marketing
 
